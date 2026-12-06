@@ -18,6 +18,12 @@
     "uniques": 2
   },
   {
+    "path": "/gritzkoo/golang-health-checker/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/actions",
     "title": "/actions",
     "count": 1,
@@ -50,12 +56,6 @@
   {
     "path": "/gritzkoo/golang-health-checker/blob/master/Makefile",
     "title": "/blob/master/Makefile",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/blob/master/docker-compose.yaml",
-    "title": "/blob/master/docker-compose.yaml",
     "count": 1,
     "uniques": 1
   }
