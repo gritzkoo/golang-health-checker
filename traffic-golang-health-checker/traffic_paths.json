@@ -36,6 +36,12 @@
     "uniques": 1
   },
   {
+    "path": "/gritzkoo/golang-health-checker/blob/master/.gitignore",
+    "title": "/blob/master/.gitignore",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/blob/master/LICENSE",
     "title": "/blob/master/LICENSE",
     "count": 1,
@@ -48,14 +54,8 @@
     "uniques": 1
   },
   {
-    "path": "/gritzkoo/golang-health-checker/blob/master/docker-compose.yaml",
-    "title": "/blob/master/docker-compose.yaml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/blob/master/pkg/healthcheck/structs.go",
-    "title": "/blob/master/pkg/healthcheck/structs.go",
+    "path": "/gritzkoo/golang-health-checker/blob/master/_config.yml",
+    "title": "/blob/master/_config.yml",
     "count": 1,
     "uniques": 1
   }
