@@ -1,11 +1,5 @@
 [
   {
-    "path": "/gritzkoo/golang-health-checker/blob/master/README.md",
-    "title": "/blob/master/README.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/gritzkoo/golang-health-checker/pulls",
     "title": "/pulls",
     "count": 3,
@@ -24,6 +18,12 @@
     "uniques": 1
   },
   {
+    "path": "/gritzkoo/golang-health-checker/activity",
+    "title": "/activity",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/blob/master/.gitignore",
     "title": "/blob/master/.gitignore",
     "count": 1,
@@ -36,26 +36,26 @@
     "uniques": 1
   },
   {
+    "path": "/gritzkoo/golang-health-checker/blob/master/README.md",
+    "title": "/blob/master/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/blob/master/_config.yml",
     "title": "/blob/master/_config.yml",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/gritzkoo/golang-health-checker/blob/master/pkg/healthcheck/structs.go",
-    "title": "/blob/master/pkg/healthcheck/structs.go",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/blob/v1.0.1/main.go",
-    "title": "/blob/v1.0.1/main.go",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/gritzkoo/golang-health-checker/blob/v1.3.1/pkg/healthcheck/structs.go",
     "title": "/blob/v1.3.1/pkg/healthcheck/structs.go",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/gritzkoo/golang-health-checker/graphs/contributors",
+    "title": "/graphs/contributors",
     "count": 1,
     "uniques": 1
   }
