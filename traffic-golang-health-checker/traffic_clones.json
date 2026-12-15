@@ -7668,14 +7668,14 @@
       "uniques": 6
     },
     {
-      "timestamp": "2026-11-30T00:00:00Z",
-      "count": 18,
-      "uniques": 10
-    },
-    {
       "timestamp": "2026-12-01T00:00:00Z",
       "count": 19,
       "uniques": 13
+    },
+    {
+      "timestamp": "2026-11-30T00:00:00Z",
+      "count": 18,
+      "uniques": 10
     },
     {
       "timestamp": "2026-12-02T00:00:00Z",
