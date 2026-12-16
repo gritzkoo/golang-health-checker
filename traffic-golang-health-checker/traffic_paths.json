@@ -2,24 +2,30 @@
   {
     "path": "/gritzkoo/golang-health-checker/pulls",
     "title": "/pulls",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/blob/master/.editorconfig",
-    "title": "/blob/master/.editorconfig",
-    "count": 2,
-    "uniques": 2
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/gritzkoo/golang-health-checker",
     "title": "Overview",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/gritzkoo/golang-health-checker/actions/workflows/build.yaml",
+    "title": "/actions/workflows/build.yaml",
     "count": 1,
     "uniques": 1
   },
   {
     "path": "/gritzkoo/golang-health-checker/activity",
     "title": "/activity",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/gritzkoo/golang-health-checker/blob/master/.editorconfig",
+    "title": "/blob/master/.editorconfig",
     "count": 1,
     "uniques": 1
   },
@@ -32,12 +38,6 @@
   {
     "path": "/gritzkoo/golang-health-checker/blob/master/Makefile",
     "title": "/blob/master/Makefile",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/blob/master/README.md",
-    "title": "/blob/master/README.md",
     "count": 1,
     "uniques": 1
   },
