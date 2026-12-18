@@ -36,12 +36,6 @@
     "uniques": 1
   },
   {
-    "path": "/gritzkoo/golang-health-checker/blob/master/Makefile",
-    "title": "/blob/master/Makefile",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/gritzkoo/golang-health-checker/blob/master/_config.yml",
     "title": "/blob/master/_config.yml",
     "count": 1,
@@ -54,8 +48,8 @@
     "uniques": 1
   },
   {
-    "path": "/gritzkoo/golang-health-checker/graphs/contributors",
-    "title": "/graphs/contributors",
+    "path": "/gritzkoo/golang-health-checker/pull/1",
+    "title": "/pull/1",
     "count": 1,
     "uniques": 1
   }
