@@ -5813,17 +5813,17 @@
       "uniques": 2
     },
     {
-      "timestamp": "2026-12-04T00:00:00Z",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 1,
       "uniques": 1
     },
     {
       "timestamp": "2026-12-05T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-04T00:00:00Z",
       "count": 1,
       "uniques": 1
     },
@@ -5879,6 +5879,11 @@
     },
     {
       "timestamp": "2026-12-16T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
       "count": 0,
       "uniques": 0
     }
