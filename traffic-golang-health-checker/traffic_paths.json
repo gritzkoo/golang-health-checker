@@ -8,14 +8,8 @@
   {
     "path": "/gritzkoo/golang-health-checker/activity",
     "title": "/activity",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/pulls",
-    "title": "/pulls",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/gritzkoo/golang-health-checker/actions/workflows/build.yaml",
@@ -36,8 +30,20 @@
     "uniques": 1
   },
   {
+    "path": "/gritzkoo/golang-health-checker/blob/master/docker-compose.yaml",
+    "title": "/blob/master/docker-compose.yaml",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/blob/v1.4.0/main.go",
     "title": "/blob/v1.4.0/main.go",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/gritzkoo/golang-health-checker/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   },
