@@ -8,8 +8,8 @@
   {
     "path": "/gritzkoo/golang-health-checker/activity",
     "title": "/activity",
-    "count": 3,
-    "uniques": 3
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/gritzkoo/golang-health-checker/actions/workflows/build.yaml",
