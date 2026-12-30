@@ -36,6 +36,18 @@
     "uniques": 1
   },
   {
+    "path": "/gritzkoo/golang-health-checker/blob/master/pkg/healthcheck/structs.go",
+    "title": "/blob/master/pkg/healthcheck/structs.go",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/gritzkoo/golang-health-checker/blob/v1.3.0/main.go",
+    "title": "/blob/v1.3.0/main.go",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/blob/v1.4.0/main.go",
     "title": "/blob/v1.4.0/main.go",
     "count": 1,
@@ -44,12 +56,6 @@
   {
     "path": "/gritzkoo/golang-health-checker/pulls",
     "title": "/pulls",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/releases/tag/v1.7.0",
-    "title": "/releases/tag/v1.7.0",
     "count": 1,
     "uniques": 1
   }
