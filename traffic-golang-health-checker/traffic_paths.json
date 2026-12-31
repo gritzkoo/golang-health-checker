@@ -2,20 +2,14 @@
   {
     "path": "/gritzkoo/golang-health-checker",
     "title": "Overview",
-    "count": 6,
-    "uniques": 6
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/gritzkoo/golang-health-checker/activity",
     "title": "/activity",
     "count": 2,
     "uniques": 2
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/actions/workflows/build.yaml",
-    "title": "/actions/workflows/build.yaml",
-    "count": 1,
-    "uniques": 1
   },
   {
     "path": "/gritzkoo/golang-health-checker/blob/master/LICENSE",
@@ -54,8 +48,8 @@
     "uniques": 1
   },
   {
-    "path": "/gritzkoo/golang-health-checker/pulls",
-    "title": "/pulls",
+    "path": "/gritzkoo/golang-health-checker/releases/tag/v1.7.0",
+    "title": "/releases/tag/v1.7.0",
     "count": 1,
     "uniques": 1
   }
