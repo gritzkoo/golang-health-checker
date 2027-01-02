@@ -2,14 +2,20 @@
   {
     "path": "/gritzkoo/golang-health-checker",
     "title": "Overview",
-    "count": 5,
-    "uniques": 5
+    "count": 6,
+    "uniques": 6
   },
   {
     "path": "/gritzkoo/golang-health-checker/activity",
     "title": "/activity",
     "count": 2,
     "uniques": 2
+  },
+  {
+    "path": "/gritzkoo/golang-health-checker/actions/workflows/build.yaml",
+    "title": "/actions/workflows/build.yaml",
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/gritzkoo/golang-health-checker/blob/master/LICENSE",
@@ -36,20 +42,20 @@
     "uniques": 1
   },
   {
+    "path": "/gritzkoo/golang-health-checker/blob/v1.0.1/main.go",
+    "title": "/blob/v1.0.1/main.go",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/gritzkoo/golang-health-checker/blob/v1.3.0/main.go",
     "title": "/blob/v1.3.0/main.go",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/gritzkoo/golang-health-checker/blob/v1.4.0/main.go",
-    "title": "/blob/v1.4.0/main.go",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/gritzkoo/golang-health-checker/releases/tag/v1.7.0",
-    "title": "/releases/tag/v1.7.0",
+    "path": "/gritzkoo/golang-health-checker/blob/v1.3.1/pkg/healthcheck/health_checker.go",
+    "title": "/blob/v1.3.1/pkg/healthcheck/health_checker.go",
     "count": 1,
     "uniques": 1
   }
